@@ -1,0 +1,32 @@
+body {
+    background-color: rgb(172, 236, 172);
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+h1 {
+    color: rgb(7, 69, 111);
+}
+
+#principal {
+    text-align: center;
+}
+
+h2 {
+    color: rgb(6, 93, 119);
+}
+
+.basico {
+    color: rgb(79, 134, 79);
+}
+
+.intermediario {
+    color: rgb(61, 58, 11);
+}
+
+.avançado {
+    color: rgb(176, 37, 37);
+}
+
+.destaque {
+    background-color: rgba(190, 224, 254, 0.612);
+}

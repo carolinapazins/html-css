@@ -1,0 +1,16 @@
+body {
+    padding: 0;
+    background-color: rgb(126, 190, 126);
+}
+
+header {
+    background-color: rgb(4, 66, 4);
+    color: rgb(126, 190, 126);
+    text-align: center;
+    font-size: 1.5em;
+}
+
+p {
+    text-align: justify;
+    text-indent: 20px;
+}

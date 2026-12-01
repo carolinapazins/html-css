@@ -1,0 +1,22 @@
+@charset "UTF-8";
+
+body {
+    background-color: aliceblue;
+    font-family: 'Courier New', Courier, monospace;
+}
+
+h1 {
+    font-size: 50px;
+    text-align: center;
+    color: darkblue;
+}
+
+h2 {
+    font-size: 30px;
+    padding-left: 20px;
+    color: blue;
+}
+
+p {
+    text-align: justify;
+}

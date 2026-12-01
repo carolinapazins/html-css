@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="shortcut icon" href="img/favicon_io/" type="image/x-icon">
+    <title>Mídias no Site</title>
+    <style>
+        h1 {
+            font-size: 3rem;
+            text-align: center;
+        }
+
+        p {
+            text-align: center;
+            font-size: 1.1rem;
+        }
+
+        video, iframe {
+            display: block;
+            margin: 0 auto;
+        }
+    </style>
+</head>
+<body>
+    <h1>Inserindo vídeos hospedados localmente</h1>
+    <p>Este vídeo está hospedado no meu próprio servidor.</p>
+   
+    <video width="700px" poster="img/img_flores.jpg" controls>
+        <source src="midia/video_flores2.mp4" type="video/mp4">
+        <source src="midia/video_flores.mp4" type="video/mp4">
+        Seu navegador não tem compatibilidade com reprodução de vídeos.
+    </video>
+
+    <h1>Incorporando vídeos externos</h1>
+    <p>Este vídeo está hospedado em um servidor externo.</p>
+    <iframe width="700" height="350"  src="https://www.youtube.com/embed/nCKwUB8EVbc?si=VNbYWmbCzmTuZ3yR" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+</body>
+</html>

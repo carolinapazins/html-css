@@ -1,0 +1,12 @@
+div {
+    display: inline-block;
+    background-color: rgb(250, 211, 218);
+    text-align: center;
+    border: 1px solid black;
+    width: 200px;
+    height: 200px;
+}
+
+div:hover {
+    background-color: rgb(255, 150, 168);
+}

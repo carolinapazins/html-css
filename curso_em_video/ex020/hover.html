@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="shortcut icon" href="img/favicon.ico" type="image/x-icon">
+    <title>Teste com Hover</title>
+
+    <style>
+        h1 {
+            text-align: center;
+        }
+
+        p, div {
+            font-size: 20px;
+        }
+
+        div {
+            width: 200px;
+        }
+
+        div > p {
+            display: none;
+        }
+
+        div:hover {
+            color: rgb(250, 142, 160);
+        }
+
+        div:hover > p {
+            display: block;
+            color: rgb(251, 139, 158);
+            background-color: rgb(255, 221, 227);
+        }
+    </style>
+</head>
+<body>
+    <h1>Teste com Hover</h1>
+    <p>Passe o mouse aqui abaixo</p>
+    <div>
+        AQUI!
+        <p>Texto escondido...</p>
+    </div>
+</body>
+</html>
