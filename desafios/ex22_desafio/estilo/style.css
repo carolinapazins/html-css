@@ -1,5 +1,13 @@
 @charset "UTF-8";
 
+@import url('https://fonts.googleapis.com/css2?family=Bad+Script&family=Passion+One:wght@400;700;900&display=swap');
+
+:root {
+    --fonte1: Verdana, Geneva, Tahoma, sans-serif;
+    --fonte2: "Passion One", cursive;
+    --fonte3: "Bad Script", cursive;
+}
+
 * {
     margin: 0;
     padding: 0;
@@ -19,6 +27,7 @@ header {
 header > h1 {
     padding-top: 40px;
     text-transform: uppercase;
+    font-size: 4vw;
 }
 
 header > p {
@@ -41,6 +50,8 @@ section {
     padding-bottom: 10vh;
     line-height: 2em;
     padding-left: 30px;
+    font-family: var(--fonte3);
+    font-size: 2.8vw;
 }
 
 section.normal {
@@ -54,8 +65,8 @@ section.imagem {
 
 section.imagem > p {
     background-color: #00000036;
-    width: 300px;
-    padding-left: 10px;
+    display: inline-block;
+    padding: 10px;
 }
 
 footer {
